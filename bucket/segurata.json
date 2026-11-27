@@ -1,0 +1,22 @@
+{
+    "version": "0.3.1",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/segurata/segurata/releases/download/v0.3.1/segurata_0.3.1_windows_amd64.zip",
+            "bin": [
+                "segurata.exe"
+            ],
+            "hash": "1ca77affa801faff649231d22fc62973b5afe60ff65ee2e1e4788c663c6b4e64"
+        },
+        "arm64": {
+            "url": "https://github.com/segurata/segurata/releases/download/v0.3.1/segurata_0.3.1_windows_arm64.zip",
+            "bin": [
+                "segurata.exe"
+            ],
+            "hash": "0ddc36c1a0e6821274f3bc84379c5a919cfabfe5335c46d600be89c2fd1ad9d6"
+        }
+    },
+    "homepage": "https://github.com/segurata/segurata",
+    "license": "Apache-2.0",
+    "description": "Security audits for the accounts and computers you manage"
+}
